@@ -16,7 +16,7 @@
 [![Open Source Experiments](https://img.shields.io/badge/Active_Experiments-12-ff2a2a?style=for-the-badge&logo=react&logoColor=white&labelColor=1a1a1a)](https://github.com/sahil2832005)
 </div>
 
-[![Code Inferno](https://github-readme-activity-graph.vercel.app/graph?username=sahil2832005&theme=redical&hide_border=true&area=true&custom_title=Code%20Combustion%20Graph&color=ff5555&line=ff2a2a&point=ffffff&area_color=1a1a1a)](https://github.com/sahil2832005)
+
 
 
 
